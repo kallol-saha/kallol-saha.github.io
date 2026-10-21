@@ -41,26 +41,45 @@
 
                         I am a <a href="https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/"><b>PhD</b></a> student at 
                         <a href="https://www.ri.cmu.edu/"><b>The Robotics Institute, CMU</b></a>. <br>I am fortunate to be advised by <a href="https://jiaoyangli.me/"><b>Prof. Jiaoyang Li</b></a> and  
-                        <a href="https://www.cs.cmu.edu/~maxim/"><b>Prof. Maxim Likhachev</b></a>. 
-                        
+                        <a href="https://www.cs.cmu.edu/~maxim/"><b>Prof. Maxim Likhachev</b></a>.
+                        Previously, I was an <a href="https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/">MSR</a> student
+                        advised by <a href="https://davheld.github.io/">Prof. David Held</a> and
+                        <a href="https://www.cs.cmu.edu/~maxim/">Prof. Maxim Likhachev</a>.
+                        <span class="highlight-note">A video of my MSR thesis talk is <a href="https://youtu.be/fn2S1uyExYY"><b>[here]</b></a>.</span>
+                        <a id="bio-toggle" href="javascript:void(0)">...Show more</a>
+                        <span id="bio-more" style="display: none;">
+                        Before that, I was at <a href="https://robotics.iiit.ac.in/">RRC, IIIT Hyderabad</a> advised by
+                        <a href="https://scholar.google.co.in/citations?hl=en&user=QDuPGHwAAAAJ&view_op=list_works&sortby=pubdate">Prof. Madhava Krishna</a>. Prior to that,
+                        I was a part of <a href="https://www.projectmanas.in/">Project Manas</a> at Manipal Institute of Technology.
+                        </span>
+                        <script>
+                            (function() {
+                                var expanded = false;
+                                var toggle = document.getElementById('bio-toggle');
+                                var more = document.getElementById('bio-more');
+                                if (toggle && more) {
+                                    toggle.addEventListener('click', function() {
+                                        expanded = !expanded;
+                                        more.style.display = expanded ? 'inline' : 'none';
+                                        toggle.textContent = expanded ? 'Show less' : '...Show more';
+                                        // Keep the toggle at the end of the paragraph when expanded
+                                        if (expanded) more.after(toggle); else more.before(toggle);
+                                    });
+                                }
+                            })();
+                        </script>
+
                         <br><br>
-                        
-                        I work on <b>combining learning and planning</b> methods for long-horizon tasks in robotics and beyond. 
+
+                        I work on <b>integrating learning and planning</b> methods for long-horizon tasks in robotics and beyond.
                         My goal is to create generalist agents that 
                         <!-- reason about the effects of action sequences on the world,  -->
                         leverage prior experience (data) to continually learn and plan, such that they are 
                         <!-- Ideally, such agents should not just imitate demonstration data but also be  -->
                         able to improvise, improve, and adapt in real-time.
                         <!-- (An <a href="https://planning-from-point-clouds.github.io/#:~:text=Qualitative%20Analysis%3A%20Out%2Dperforming%20Human%20Demonstrations">example</a> of this is on my recent project!) -->
-                        
-                       <br><br>
-                       
-                        Previously, I was an <a href="https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/">MSR</a> student 
-                        advised by <a href="https://davheld.github.io/">Prof. David Held</a> and  
-                        <a href="https://www.cs.cmu.edu/~maxim/">Prof. Maxim Likhachev</a>. <span class="highlight-note">A video of my MSR thesis talk is <a href="https://youtu.be/fn2S1uyExYY"><b>[here]</b></a>.</span> 
-                        Before that, I was at <a href="https://robotics.iiit.ac.in/">RRC, IIIT Hyderabad</a> advised by 
-                        <a href="https://scholar.google.co.in/citations?hl=en&user=QDuPGHwAAAAJ&view_op=list_works&sortby=pubdate">Prof. Madhava Krishna</a>. Prior to that,
-                        I was a part of <a href="https://www.projectmanas.in/">Project Manas</a> at Manipal Institute of Technology<br>
+
+                       <br>
 
                         
 
@@ -134,8 +153,8 @@
                     <p> <strong>Kallol Saha</strong>, <a href="https://evelinehong.github.io/">Yining Hong</a>, <a href="https://amburger66.github.io/">Amber Li</a>, <a href="https://profiles.stanford.edu/yejin-choi">Yejin Choi</a>, <a href="https://www.cs.cmu.edu/~maxim/">Maxim Likhachev</a>, <a href="https://davheld.github.io/">David Held</a> <br>
                        <b><i>CoRL 2026</i> &nbsp;<span style="color: red;">(Oral Presentation - top 1%)</span></b> <br>
                        <a href="https://distilled-search.github.io/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                       <a href="">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                       <a href="">Code</a>
+                       <a href="https://arxiv.org/abs/2610.25785">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                       <a href="https://github.com/kallol-saha/DISCO">Code</a>
                     </p>
                     <p> <br> </p>
                 </div>
