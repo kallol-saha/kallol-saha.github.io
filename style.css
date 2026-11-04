@@ -423,20 +423,28 @@ h3 {
     width: 100%;
     border-radius: 10px;
 }
-/* Award label: rainbow text whose colours keep flowing. The gradient starts and ends on the same colour
-   and the animation shifts it by exactly one period, so the loop has no seam. Deeper hues keep it readable on white. */
+/* Award label: rainbow text whose colours keep flowing. One full rainbow spans about the label's width, so every
+   hue is on screen at once and it never reads as a single colour. Blue and indigo are left out because the page's
+   links and author name use them. The gradient starts and ends on the same colour and the animation shifts it by
+   exactly one period (10em), so the loop has no seam. */
 .award-rainbow {
-    background: linear-gradient(90deg, #e11d48, #ea580c, #ca8a04, #16a34a, #0891b2, #2563eb, #9333ea, #e11d48);
-    background-size: 200% auto;
+    background: linear-gradient(90deg, #ff1f4b, #ff7a00, #f5b700, #22c55e, #00b3b3, #e83fd0, #ff1f4b);
+    background-size: 10em 100%;
+    background-repeat: repeat-x;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
-    animation: award-rainbow-flow 4s linear infinite;
+    animation: award-rainbow-flow 3s linear infinite;
+}
+/* the trophy keeps its own colours instead of being filled with the gradient */
+.award-rainbow .award-emoji {
+    -webkit-text-fill-color: initial;
+    color: initial;
 }
 @keyframes award-rainbow-flow {
-    from { background-position: 0% center; }
-    to { background-position: -200% center; }
+    from { background-position: 0 0; }
+    to { background-position: 10em 0; }
 }
 @media (prefers-reduced-motion: reduce) {
     .award-rainbow { animation: none; }
